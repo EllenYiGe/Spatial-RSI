@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Spatial-RSI</h1>
+<h1><img src="assets/logo.png" alt="Spatial-RSI logo" height="44" align="absmiddle"> Spatial-RSI</h1>
 
 <h3>📐 Recursive Harness Evolution for Agentic Spatial Reasoning</h3>
 
