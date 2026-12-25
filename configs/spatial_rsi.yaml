@@ -1,0 +1,11 @@
+adoption:
+  margin: 2
+
+after_adoption:
+  restoring_default: -2
+
+tolerances:
+  numerical_answer:
+    distance_size_area: 0.10
+    other: 0.05
+  comparison: 0.1

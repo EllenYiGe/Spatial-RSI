@@ -1,0 +1,48 @@
+Spatial-RSI Non-Commercial Research License
+
+Copyright (c) The Spatial-RSI authors
+
+1. Definitions
+
+"Software" means the source code, configuration files, documentation and other
+files distributed with this license. "You" means any person or entity that uses
+the Software under this license. "Non-commercial research" means scientific
+research that is not intended for, or directed toward, commercial advantage or
+monetary compensation.
+
+2. Grant
+
+Subject to the terms of this license, the authors grant you a worldwide,
+non-exclusive, royalty-free copyright license to use, reproduce, modify and
+distribute the Software, and to prepare and distribute derivative works of it,
+for non-commercial research.
+
+3. Conditions
+
+(a) You may not use the Software or any derivative work of it for any purpose
+    other than non-commercial research.
+(b) Any copy of the Software or of a substantial portion of it must include this
+    license and the copyright notice above.
+(c) A derivative work that you distribute must state that you changed the
+    Software and must carry the use limitation of condition (a).
+(d) Files that carry their own license are governed by that license.
+
+4. Names
+
+This license does not grant permission to use the names of the authors to
+endorse or promote products or works derived from the Software.
+
+5. Termination
+
+Your rights under this license end automatically if you do not comply with its
+terms.
+
+6. Disclaimer of warranty and limitation of liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
